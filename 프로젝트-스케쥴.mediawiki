@@ -1,0 +1,58 @@
+Project Name: Digital OKCC
+
+{| class="wikitable"
+|-
+! Release !! 기간 || 작업목록 !! 세부항목 
+|-
+
+|rowspan="8"|Release 1
+|rowspan="8"|미정
+|rowspan="3"|개발환경 설정
+|GitHub Setting
+|-
+|테스트 서버 Setting
+|-
+|Laravel 서버에 테스트 해보기
+|-
+|rowspan="5"|주소록 출력
+|주소록 DB 설계
+|-
+|테스트 데이타 생성
+|-
+|전체 화면 frame 구성
+|-
+|Header/Footer 디자인
+|-
+|주소록 리스트 가져와서 출력하기
+|-
+
+|rowspan="7"|Release 2
+|rowspan="7"|미정
+|rowspan="3"|로그인 기능
+|로그인 화면 디자인
+|-
+|유저 등록 flow 구상
+|-
+|로그인 기능 구현
+|-
+|rowspan="3"|주소록 입력/수정/삭제
+|입력화면
+|-
+|수정화면
+|-
+|삭제화면
+|-
+|rowspan="1"|관리자 페이지
+|관리자 페이지 구성
+|-
+
+|rowspan="1"|Release 3
+|rowspan="1"|미정
+|rowspan="1"|심방관리 기능
+|TODO
+
+
+
+|}
+
+
