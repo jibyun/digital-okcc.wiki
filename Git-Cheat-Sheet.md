@@ -26,6 +26,7 @@ How to set up git difftool:
 1. Simplest: **_git log_**
 2. To see the file change list per commit: **_git log --name-status_** (A: added, M: modified, D: deleted) or **_git log --summary_**
 3. To see the commit history in a particular directory: **_git log -- \<directory\>_**
+4. To see the a particular file's change log: **_git log -p <file_path>_**
 ***
 **To temporarily store away and recover the file(s) you're working on**
 1. To store away: **_git stash_** or with message: **_git stash save "your message"_**
@@ -35,6 +36,13 @@ How to set up git difftool:
 
 NOTE that stash list is a stack (First In Last Out)
 ***
-
-
-
+**To go back to an old commit**
+1. get commit id from **_git log_**
+2. **_git checkout <commit_id>_**
+3. when done: **_git checkout <branch_you_were_on>_**
+***
+**To compare changes**
+1. particular file between 2 commits: **_git diff[tool] <older_commit_id>..<newer_commit_id> <file_path>_**
+2. particular file between 2 branches: **_git diff[tool] <branch> <another_branch> -- \<file path\>_**
+3. summary of differences between 2 branches: **_git diff --name-status <branch>..<another_branch>_**
+***
